@@ -1,22 +1,379 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sobre o projeto | Conecta Digital</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
+
+<style>
+.about-hero {
+  background: linear-gradient(120deg,#3156B8,#7657C8);
+  color: white;
+  padding: 48px;
+  border-radius: 24px;
+  margin-bottom: 35px;
+}
+.about-hero h1 {
+  font-family: Poppins,sans-serif;
+  font-size: clamp(30px,5vw,44px);
+  margin: 12px 0;
+}
+.about-hero p {
+  max-width: 700px;
+  line-height: 1.8;
+  opacity: .96;
+}
+.about-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.about-section {
+  margin: 42px 0;
+}
+.about-section h2 {
+  font-family: Poppins,sans-serif;
+  color: #25304A;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+.about-section p {
+  color: #65708A;
+  line-height: 1.8;
+  max-width: 850px;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 17px;
+  margin-top: 22px;
+}
+.about-card {
+  background: white;
+  border: 1px solid #E6E9F2;
+  border-radius: 17px;
+  padding: 23px;
+}
+.about-card .symbol {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+.about-card h3 {
+  font-family: Poppins,sans-serif;
+  font-size: 17px;
+  color: #3156B8;
+  margin-bottom: 9px;
+}
+.about-card p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+.ods-card {
+  background: #F0EDFA;
+  border-radius: 20px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 25px;
+  align-items: center;
+  margin-top: 20px;
+}
+.ods-number {
+  background: #C5192D;
+  color: white;
+  border-radius: 15px;
+  padding: 25px 15px;
+  text-align: center;
+}
+.ods-number strong {
+  display: block;
+  font-size: 42px;
+  font-family: Poppins,sans-serif;
+}
+.ods-number span {
+  font-size: 13px;
+  font-weight: 700;
+}
+.ods-card h3 {
+  color: #25304A;
+  font-family: Poppins,sans-serif;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.ods-card p {
+  color: #65708A;
+  line-height: 1.7;
+  font-size: 14px;
+}
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+.tech-item {
+  background: #EAE6FA;
+  color: #6046A8;
+  border-radius: 30px;
+  padding: 9px 15px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.about-highlight {
+  background: #F5F7FC;
+  border-left: 4px solid #7657C8;
+  border-radius: 0 14px 14px 0;
+  padding: 20px;
+  margin-top: 22px;
+  color: #46516B;
+  line-height: 1.8;
+}
+.about-final {
+  background: linear-gradient(120deg,#3156B8,#7657C8);
+  color: white;
+  border-radius: 20px;
+  padding: 32px;
+  text-align: center;
+  margin-top: 40px;
+}
+.about-final h2 {
+  font-family: Poppins,sans-serif;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+.about-final p {
+  line-height: 1.7;
+  opacity: .95;
+}
+@media(max-width:650px) {
+  .about-hero { padding: 29px 22px; }
+  .ods-card { grid-template-columns: 1fr; }
+}
+</style>
 </head>
+
 <body>
-<header class="site-header"><div class="container nav-wrap">
-<a class="brand" href="../index.html"><span class="brand-mark">✦</span><span class="brand-name">Conecta <strong>Digital</strong></span></a>
-<nav class="main-nav" aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../index.html#trilhas">Aprenda</a><a href="../index.html#sobre">Sobre</a></nav>
-</div></header>
-<main class="section"><div class="container">
-<span class="eyebrow">CONECTA DIGITAL</span><h1>Sobre o projeto</h1>
-<p style="max-width:650px;color:#65708A">O Conecta Digital é uma iniciativa educativa que busca aproximar estudantes da tecnologia por meio de conteúdos acessíveis e atividades de aprendizagem.</p>
-<p><a class="button button-primary" href="../index.html">Voltar à página inicial</a></p>
-</div></main>
-<footer class="site-footer"><div class="container footer-inner"><span>Conecta Digital</span><span class="copyright">Projeto educativo de inclusão digital.</span></div></footer>
-</body></html>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">✦</span>
+      <span class="brand-name">Conecta <strong>Digital</strong></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="../index.html">Início</a>
+      <a href="../index.html#trilhas">Aprenda</a>
+      <a href="../index.html#sobre">Sobre</a>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+<div class="container">
+
+  <section class="about-hero">
+    <span class="about-label">CONHEÇA NOSSA INICIATIVA</span>
+    <h1>Sobre o Conecta Digital</h1>
+    <p>
+      Conhecimento que conecta você ao mundo. Uma iniciativa educativa
+      que utiliza a tecnologia como ferramenta de aprendizagem,
+      autonomia e inclusão.
+    </p>
+  </section>
+
+  <section class="about-section">
+    <h2>O que é o Conecta Digital?</h2>
+    <p>
+      O Conecta Digital é um projeto educativo de inclusão digital
+      desenvolvido no contexto de uma atividade extensionista do curso
+      de Sistemas de Informação. A iniciativa busca contribuir para
+      o desenvolvimento de conhecimentos e habilidades relacionados
+      ao uso consciente, seguro e produtivo das tecnologias digitais.
+    </p>
+    <p style="margin-top:12px">
+      Por meio de um site com conteúdos organizados e atividades
+      interativas, o projeto oferece materiais de apoio sobre informática
+      básica, ferramentas digitais e segurança na internet, utilizando
+      linguagem acessível e exemplos próximos da realidade dos estudantes.
+    </p>
+  </section>
+
+  <section class="about-section">
+    <h2>Por que este projeto foi criado?</h2>
+    <p>
+      O acesso à tecnologia não significa, necessariamente, saber
+      utilizá-la de maneira autônoma, crítica e segura. Por isso, é
+      importante promover oportunidades de aprendizagem que ajudem
+      os estudantes a desenvolver competências digitais aplicáveis
+      em sua rotina escolar e pessoal.
+    </p>
+    <div class="about-highlight">
+      <strong>Nosso propósito:</strong> tornar o conhecimento digital
+      mais acessível, aproximando os estudantes de ferramentas e
+      práticas que favoreçam a aprendizagem, a comunicação e a
+      participação responsável no ambiente digital.
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>Objetivos do projeto</h2>
+
+    <div class="about-grid">
+      <article class="about-card">
+        <div class="symbol">💻</div>
+        <h3>Conhecimentos básicos</h3>
+        <p>
+          Apresentar conceitos fundamentais de informática,
+          componentes do computador e organização de arquivos.
+        </p>
+      </article>
+
+      <article class="about-card">
+        <div class="symbol">📚</div>
+        <h3>Aprendizagem digital</h3>
+        <p>
+          Incentivar o uso de ferramentas digitais para pesquisas,
+          atividades escolares, produção de textos e apresentações.
+        </p>
+      </article>
+
+      <article class="about-card">
+        <div class="symbol">🔒</div>
+        <h3>Segurança na internet</h3>
+        <p>
+          Orientar sobre proteção de dados, senhas, golpes virtuais,
+          privacidade e respeito nas interações online.
+        </p>
+      </article>
+
+      <article class="about-card">
+        <div class="symbol">🚀</div>
+        <h3>Autonomia digital</h3>
+        <p>
+          Estimular a confiança e a capacidade de utilizar recursos
+          tecnológicos de forma consciente e independente.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>Para quem é o projeto?</h2>
+    <p>
+      O público prioritário do Conecta Digital é formado por estudantes
+      do 6º ao 9º ano do Ensino Fundamental, considerando suas
+      necessidades de aprendizagem e o contato cada vez mais frequente
+      com recursos tecnológicos.
+    </p>
+    <p style="margin-top:12px">
+      Os conteúdos também podem servir como material de apoio para
+      professores e demais interessados em desenvolver conhecimentos
+      relacionados à inclusão e à educação digital.
+    </p>
+  </section>
+
+  <section class="about-section">
+    <h2>Contribuição para a Educação de Qualidade</h2>
+
+    <div class="ods-card">
+      <div class="ods-number">
+        <strong>4</strong>
+        <span>EDUCAÇÃO DE QUALIDADE</span>
+      </div>
+      <div>
+        <h3>Objetivo de Desenvolvimento Sustentável 4</h3>
+        <p>
+          O projeto está alinhado ao ODS 4 da Agenda 2030 da Organização
+          das Nações Unidas, que busca assegurar uma educação inclusiva,
+          equitativa e de qualidade, além de promover oportunidades de
+          aprendizagem ao longo da vida para todos.
+        </p>
+        <p style="margin-top:10px">
+          Ao disponibilizar conteúdos educativos sobre tecnologia,
+          o Conecta Digital procura contribuir para a ampliação das
+          oportunidades de aprendizagem e o desenvolvimento de
+          competências digitais.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>Tecnologias utilizadas</h2>
+    <p>
+      O site foi desenvolvido utilizando tecnologias fundamentais
+      para a construção de páginas web, com organização de arquivos
+      e controle de versões durante o processo de desenvolvimento.
+    </p>
+
+    <div class="tech-list">
+      <span class="tech-item">HTML5</span>
+      <span class="tech-item">CSS3</span>
+      <span class="tech-item">JavaScript</span>
+      <span class="tech-item">Git</span>
+      <span class="tech-item">GitHub</span>
+      <span class="tech-item">GitHub Pages</span>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>Como o site está organizado?</h2>
+    <div class="about-grid">
+      <article class="about-card">
+        <div class="symbol">🧭</div>
+        <h3>Informática básica</h3>
+        <p>Conceitos essenciais para conhecer e utilizar o computador.</p>
+      </article>
+
+      <article class="about-card">
+        <div class="symbol">🛠️</div>
+        <h3>Ferramentas digitais</h3>
+        <p>Recursos para estudar, pesquisar e produzir conteúdos.</p>
+      </article>
+
+      <article class="about-card">
+        <div class="symbol">🛡️</div>
+        <h3>Segurança digital</h3>
+        <p>Orientações para uma experiência online mais consciente.</p>
+      </article>
+
+      <article class="about-card">
+        <div class="symbol">🎯</div>
+        <h3>Atividades</h3>
+        <p>Questões interativas para revisar e praticar conhecimentos.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="about-final">
+    <h2>Conhecimento que conecta você ao mundo!</h2>
+    <p>
+      Aprender sobre tecnologia é também desenvolver autonomia,
+      responsabilidade e novas possibilidades para o futuro.
+    </p>
+    <p style="margin-top:20px">
+      <a class="button" href="../index.html"
+         style="background:white;color:#3156B8">
+        Explorar o Conecta Digital
+      </a>
+    </p>
+  </section>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>Conecta Digital</span>
+    <span class="copyright">Projeto educativo de inclusão digital.</span>
+  </div>
+</footer>
+
+</body>
+</html>

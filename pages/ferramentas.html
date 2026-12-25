@@ -1,22 +1,516 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Ferramentas digitais | Conecta Digital</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="../css/style.css">
+
+<style>
+.intro-box {
+    background: linear-gradient(135deg, #3156B8, #7657C8);
+    color: white;
+    padding: 42px;
+    border-radius: 22px;
+    margin: 28px 0;
+}
+.intro-box h1 {
+    color: white;
+    margin-bottom: 14px;
+}
+.intro-box p {
+    max-width: 680px;
+    line-height: 1.8;
+    color: #F2F0FF;
+}
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin: 28px 0 50px;
+}
+.module-card {
+    display: block;
+    padding: 22px;
+    background: white;
+    border: 1px solid #E5E8F2;
+    border-radius: 16px;
+    text-decoration: none;
+    color: #25304A;
+    transition: .2s ease;
+}
+.module-card:hover {
+    transform: translateY(-4px);
+    border-color: #7657C8;
+    box-shadow: 0 8px 22px rgba(49, 86, 184, .10);
+}
+.module-icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+.module-card h3 {
+    font-family: Poppins, sans-serif;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+.module-card p {
+    font-size: 14px;
+    color: #65708A;
+    line-height: 1.6;
+}
+.lesson {
+    padding: 30px;
+    margin: 26px 0;
+    background: white;
+    border: 1px solid #E5E8F2;
+    border-radius: 18px;
+    scroll-margin-top: 25px;
+}
+.lesson h2 {
+    font-family: Poppins, sans-serif;
+    color: #3156B8;
+    margin-bottom: 14px;
+}
+.lesson h3 {
+    font-family: Poppins, sans-serif;
+    font-size: 17px;
+    margin: 22px 0 8px;
+    color: #25304A;
+}
+.lesson p, .lesson li {
+    color: #58647D;
+    line-height: 1.8;
+}
+.lesson ul {
+    padding-left: 22px;
+}
+.tip {
+    background: #EAE6FA;
+    border-left: 4px solid #7657C8;
+    padding: 16px 20px;
+    border-radius: 9px;
+    margin-top: 20px;
+    color: #3C3562;
+    line-height: 1.7;
+}
+.activity {
+    background: #F5F7FC;
+    padding: 22px;
+    border-radius: 14px;
+    margin-top: 22px;
+}
+.activity button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 9px 0;
+    padding: 13px 16px;
+    border: 1px solid #DDE2EF;
+    border-radius: 9px;
+    background: white;
+    color: #25304A;
+    cursor: pointer;
+    font: inherit;
+}
+.activity button:hover {
+    border-color: #7657C8;
+    background: #F0EDFC;
+}
+.activity button:focus-visible {
+    outline: 3px solid #7657C8;
+    outline-offset: 3px;
+}
+.feedback {
+    font-weight: 600;
+    margin-top: 14px;
+}
+@media(max-width:600px) {
+    .intro-box { padding: 28px 22px; }
+    .lesson { padding: 22px; }
+}
+</style>
 </head>
+
 <body>
-<header class="site-header"><div class="container nav-wrap">
-<a class="brand" href="../index.html"><span class="brand-mark">✦</span><span class="brand-name">Conecta <strong>Digital</strong></span></a>
-<nav class="main-nav" aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../index.html#trilhas">Aprenda</a><a href="../index.html#sobre">Sobre</a></nav>
-</div></header>
-<main class="section"><div class="container">
-<span class="eyebrow">CONECTA DIGITAL</span><h1>Ferramentas digitais</h1>
-<p style="max-width:650px;color:#65708A">Explore recursos digitais que podem ajudar nos estudos, na criação e na organização de ideias.</p>
-<p><a class="button button-primary" href="../index.html">Voltar à página inicial</a></p>
-</div></main>
-<footer class="site-footer"><div class="container footer-inner"><span>Conecta Digital</span><span class="copyright">Projeto educativo de inclusão digital.</span></div></footer>
-</body></html>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+        <a class="brand" href="../index.html">
+            <span class="brand-mark">✦</span>
+            <span class="brand-name">Conecta <strong>Digital</strong></span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a href="../index.html">Início</a>
+            <a href="../index.html#trilhas">Aprenda</a>
+            <a href="../index.html#sobre">Sobre</a>
+        </nav>
+    </div>
+</header>
+
+<main class="section">
+<div class="container">
+
+    <span class="eyebrow">TRILHA DE APRENDIZAGEM</span>
+
+    <section class="intro-box">
+        <h1>Ferramentas digitais</h1>
+        <p>
+            A tecnologia oferece diversos recursos para estudar,
+            criar projetos, pesquisar informações e compartilhar
+            conhecimentos. Nesta trilha, você vai conhecer ferramentas
+            que podem facilitar sua rotina e ampliar suas possibilidades
+            de aprendizagem!
+        </p>
+        <a class="button button-primary" href="#conteudos">
+            Começar a aprender
+        </a>
+    </section>
+
+    <section id="conteudos">
+        <h2>O que você vai aprender?</h2>
+        <p>Explore os conteúdos e descubra novas possibilidades digitais.</p>
+
+        <div class="module-grid">
+
+            <a class="module-card" href="#textos">
+                <div class="module-icon">📝</div>
+                <h3>Editores de texto</h3>
+                <p>Aprenda a criar, editar e formatar documentos.</p>
+            </a>
+
+            <a class="module-card" href="#apresentacoes">
+                <div class="module-icon">📊</div>
+                <h3>Apresentações digitais</h3>
+                <p>Organize ideias e crie apresentações visuais.</p>
+            </a>
+
+            <a class="module-card" href="#pesquisas">
+                <div class="module-icon">🔎</div>
+                <h3>Pesquisas na internet</h3>
+                <p>Encontre informações e avalie a confiabilidade das fontes.</p>
+            </a>
+
+            <a class="module-card" href="#nuvem">
+                <div class="module-icon">☁️</div>
+                <h3>Armazenamento em nuvem</h3>
+                <p>Guarde arquivos e acesse documentos pela internet.</p>
+            </a>
+
+            <a class="module-card" href="#aplicativos">
+                <div class="module-icon">📱</div>
+                <h3>Aplicativos educacionais</h3>
+                <p>Conheça recursos digitais que ajudam nos estudos.</p>
+            </a>
+
+            <a class="module-card" href="#ia">
+                <div class="module-icon">🤖</div>
+                <h3>Inteligência Artificial</h3>
+                <p>Descubra como utilizar a IA de maneira responsável.</p>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="lesson" id="textos">
+        <h2>01. Editores de texto</h2>
+
+        <p>
+            Os editores de texto são ferramentas utilizadas para
+            escrever, editar, formatar e organizar documentos.
+            Eles podem ser usados para produzir trabalhos escolares,
+            relatórios, cartas, resumos e outras atividades.
+        </p>
+
+        <h3>Ferramentas conhecidas</h3>
+        <ul>
+            <li><strong>Microsoft Word:</strong> permite criar e formatar documentos.</li>
+            <li><strong>Google Docs:</strong> editor on-line que permite criar e compartilhar textos.</li>
+            <li><strong>LibreOffice Writer:</strong> editor de texto gratuito que funciona em diferentes sistemas.</li>
+        </ul>
+
+        <h3>O que podemos fazer?</h3>
+        <ul>
+            <li>Alterar o tamanho e o tipo da fonte.</li>
+            <li>Destacar palavras em negrito, itálico ou sublinhado.</li>
+            <li>Inserir imagens e tabelas.</li>
+            <li>Organizar parágrafos e títulos.</li>
+            <li>Salvar e compartilhar documentos.</li>
+        </ul>
+
+        <div class="tip">
+            💡 <strong>Experimente!</strong>
+            Crie um documento com o título "Meu primeiro trabalho digital".
+            Escreva três frases sobre um assunto que você gosta,
+            destaque o título em negrito e salve o arquivo.
+        </div>
+    </section>
+
+    <section class="lesson" id="apresentacoes">
+        <h2>02. Apresentações digitais</h2>
+
+        <p>
+            As apresentações digitais permitem organizar informações
+            em slides, combinando textos, imagens, gráficos e outros
+            elementos visuais.
+            São muito utilizadas em trabalhos escolares, palestras e projetos.
+        </p>
+
+        <h3>Algumas ferramentas</h3>
+        <ul>
+            <li><strong>Microsoft PowerPoint:</strong> ferramenta para criação de apresentações.</li>
+            <li><strong>Google Slides:</strong> permite criar apresentações on-line e colaborar com outras pessoas.</li>
+            <li><strong>Canva:</strong> oferece modelos e recursos visuais para criar apresentações e outros materiais.</li>
+        </ul>
+
+        <h3>Dicas para uma boa apresentação</h3>
+        <ul>
+            <li>Utilize títulos claros e objetivos.</li>
+            <li>Evite colocar textos muito longos nos slides.</li>
+            <li>Escolha cores que facilitem a leitura.</li>
+            <li>Utilize imagens relacionadas ao assunto.</li>
+            <li>Organize as informações em uma sequência lógica.</li>
+        </ul>
+
+        <div class="tip">
+            💡 <strong>Desafio:</strong>
+            Imagine que você precisa apresentar seu animal favorito.
+            Crie três slides: apresentação do animal, características
+            e curiosidades.
+        </div>
+    </section>
+
+    <section class="lesson" id="pesquisas">
+        <h2>03. Pesquisas na internet</h2>
+
+        <p>
+            A internet permite acessar uma enorme quantidade de informações.
+            Os mecanismos de busca ajudam a encontrar páginas,
+            imagens, vídeos e materiais sobre diferentes assuntos.
+        </p>
+
+        <h3>Exemplos de mecanismos de busca</h3>
+        <ul>
+            <li><strong>Google:</strong> ferramenta de pesquisa na internet.</li>
+            <li><strong>Bing:</strong> mecanismo de busca da Microsoft.</li>
+            <li><strong>DuckDuckGo:</strong> buscador com foco em privacidade.</li>
+        </ul>
+
+        <h3>Como pesquisar melhor?</h3>
+        <ul>
+            <li>Utilize palavras-chave relacionadas ao assunto.</li>
+            <li>Escreva perguntas claras e específicas.</li>
+            <li>Compare informações encontradas em diferentes fontes.</li>
+            <li>Observe a autoria e a data de publicação.</li>
+            <li>Prefira fontes confiáveis e especializadas.</li>
+        </ul>
+
+        <h3>Como identificar informações falsas?</h3>
+        <p>
+            Nem tudo o que aparece na internet é verdadeiro.
+            Antes de compartilhar uma informação, verifique sua origem,
+            procure outras fontes e desconfie de mensagens sensacionalistas.
+        </p>
+
+        <div class="tip">
+            💡 <strong>Importante:</strong>
+            Uma informação aparecer entre os primeiros resultados
+            de uma pesquisa não significa que ela seja verdadeira.
+            Sempre confira a fonte!
+        </div>
+    </section>
+
+    <section class="lesson" id="nuvem">
+        <h2>04. Armazenamento em nuvem</h2>
+
+        <p>
+            O armazenamento em nuvem permite guardar arquivos em servidores
+            acessados pela internet. Assim, é possível consultar documentos
+            em diferentes dispositivos, desde que exista conexão e
+            autorização de acesso.
+        </p>
+
+        <h3>Exemplos de serviços</h3>
+        <ul>
+            <li><strong>Google Drive:</strong> permite armazenar e compartilhar arquivos.</li>
+            <li><strong>OneDrive:</strong> serviço de armazenamento da Microsoft.</li>
+            <li><strong>Dropbox:</strong> plataforma para guardar e sincronizar arquivos.</li>
+        </ul>
+
+        <h3>Vantagens da nuvem</h3>
+        <ul>
+            <li>Acesso aos arquivos em diferentes dispositivos.</li>
+            <li>Compartilhamento de documentos.</li>
+            <li>Colaboração em trabalhos escolares.</li>
+            <li>Possibilidade de manter cópias de segurança.</li>
+        </ul>
+
+        <h3>Cuidados importantes</h3>
+        <ul>
+            <li>Não compartilhe senhas com outras pessoas.</li>
+            <li>Confira quem tem permissão para acessar seus arquivos.</li>
+            <li>Evite armazenar informações pessoais em contas públicas ou compartilhadas.</li>
+            <li>Utilize senhas fortes e autenticação em duas etapas quando disponível.</li>
+        </ul>
+
+        <div class="tip">
+            💡 <strong>Exemplo:</strong>
+            Você pode salvar um trabalho escolar no Google Drive
+            e acessá-lo depois pelo computador da escola ou pelo celular,
+            utilizando sua própria conta.
+        </div>
+    </section>
+
+    <section class="lesson" id="aplicativos">
+        <h2>05. Aplicativos educacionais</h2>
+
+        <p>
+            Aplicativos educacionais são programas que ajudam no processo
+            de aprendizagem. Eles podem oferecer exercícios, aulas,
+            jogos educativos, leituras e atividades interativas.
+        </p>
+
+        <h3>Alguns exemplos</h3>
+        <ul>
+            <li><strong>Khan Academy:</strong> oferece conteúdos e exercícios de diferentes disciplinas.</li>
+            <li><strong>Duolingo:</strong> auxilia no aprendizado de idiomas.</li>
+            <li><strong>GeoGebra:</strong> permite explorar conceitos matemáticos de maneira visual.</li>
+            <li><strong>Quizizz:</strong> possibilita atividades e questionários interativos.</li>
+        </ul>
+
+        <h3>Como escolher um aplicativo?</h3>
+        <ul>
+            <li>Verifique se o conteúdo é adequado à sua idade e necessidade.</li>
+            <li>Confira a reputação e a origem do aplicativo.</li>
+            <li>Observe as permissões solicitadas.</li>
+            <li>Consulte um responsável antes de realizar cadastros ou compras.</li>
+        </ul>
+
+        <div class="tip">
+            💡 <strong>Uma boa ideia:</strong>
+            Utilize aplicativos educativos para revisar conteúdos
+            estudados em sala de aula e praticar novas habilidades.
+        </div>
+    </section>
+
+    <section class="lesson" id="ia">
+        <h2>06. Inteligência Artificial</h2>
+
+        <p>
+            A Inteligência Artificial (IA) é uma tecnologia que permite
+            que sistemas computacionais realizem tarefas que normalmente
+            exigem capacidades associadas à inteligência humana,
+            como reconhecer padrões, produzir textos e analisar informações.
+        </p>
+
+        <h3>Onde encontramos IA?</h3>
+        <ul>
+            <li>Assistentes virtuais.</li>
+            <li>Ferramentas de tradução.</li>
+            <li>Sistemas de recomendação de vídeos e músicas.</li>
+            <li>Aplicativos de reconhecimento de imagens e voz.</li>
+            <li>Ferramentas que auxiliam na produção de textos e pesquisas.</li>
+        </ul>
+
+        <h3>Como a IA pode ajudar nos estudos?</h3>
+        <ul>
+            <li>Explicar um conteúdo utilizando exemplos simples.</li>
+            <li>Organizar ideias para um trabalho.</li>
+            <li>Auxiliar na criação de um roteiro de apresentação.</li>
+            <li>Sugerir exercícios para praticar.</li>
+            <li>Ajudar a compreender palavras e conceitos desconhecidos.</li>
+        </ul>
+
+        <h3>Cuidados ao utilizar Inteligência Artificial</h3>
+        <ul>
+            <li>Confira as informações fornecidas pela ferramenta.</li>
+            <li>Não compartilhe dados pessoais ou informações confidenciais.</li>
+            <li>Não copie respostas sem compreender o conteúdo.</li>
+            <li>Utilize a IA como apoio, não como substituta do seu aprendizado.</li>
+            <li>Informe quando uma atividade exigir a identificação do uso de IA.</li>
+        </ul>
+
+        <div class="tip">
+            💡 <strong>Para refletir:</strong>
+            A Inteligência Artificial pode ajudar você a aprender,
+            mas pensar, questionar, verificar e construir seu próprio
+            conhecimento continuam sendo fundamentais!
+        </div>
+    </section>
+
+    <section class="lesson" id="atividade">
+        <h2>🎯 Vamos praticar?</h2>
+
+        <p>
+            Agora que você conheceu diferentes ferramentas digitais,
+            teste seus conhecimentos!
+        </p>
+
+        <div class="activity">
+            <h3>Qual ferramenta é utilizada principalmente para armazenar arquivos na nuvem?</h3>
+
+            <button type="button" onclick="responder(this, false)">
+                A) Microsoft PowerPoint
+            </button>
+
+            <button type="button" onclick="responder(this, true)">
+                B) Google Drive
+            </button>
+
+            <button type="button" onclick="responder(this, false)">
+                C) Paint
+            </button>
+
+            <button type="button" onclick="responder(this, false)">
+                D) Calculadora
+            </button>
+
+            <p id="feedback" class="feedback" aria-live="polite"></p>
+        </div>
+    </section>
+
+    <div style="text-align:center; margin:40px 0;">
+        <a class="button button-primary" href="../index.html">
+            Voltar à página inicial
+        </a>
+    </div>
+
+</div>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <span>Conecta Digital</span>
+        <span class="copyright">Projeto educativo de inclusão digital.</span>
+    </div>
+</footer>
+
+<script>
+function responder(botao, correta) {
+    const feedback = document.getElementById("feedback");
+    const botoes = document.querySelectorAll(".activity button");
+
+    botoes.forEach(item => {
+        item.disabled = true;
+        item.style.cursor = "default";
+    });
+
+    if (correta) {
+        feedback.textContent = "🎉 Muito bem! O Google Drive permite armazenar e compartilhar arquivos na nuvem.";
+        feedback.style.color = "#23804B";
+    } else {
+        feedback.textContent = "Quase lá! A resposta correta é Google Drive. Revise o conteúdo de armazenamento em nuvem!";
+        feedback.style.color = "#B45B30";
+    }
+}
+</script>
+
+</body>
+</html>

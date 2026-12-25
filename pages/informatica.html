@@ -1,22 +1,474 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Informática básica | Conecta Digital</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="../css/style.css">
+
+<style>
+.intro-box {
+    background: linear-gradient(135deg, #3156B8, #7657C8);
+    color: white;
+    padding: 42px;
+    border-radius: 22px;
+    margin: 28px 0;
+}
+.intro-box h1 {
+    color: white;
+    margin-bottom: 14px;
+}
+.intro-box p {
+    max-width: 680px;
+    line-height: 1.8;
+    color: #F2F0FF;
+}
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin: 28px 0 50px;
+}
+.module-card {
+    display: block;
+    padding: 22px;
+    background: white;
+    border: 1px solid #E5E8F2;
+    border-radius: 16px;
+    text-decoration: none;
+    color: #25304A;
+    transition: .2s ease;
+}
+.module-card:hover {
+    transform: translateY(-4px);
+    border-color: #7657C8;
+    box-shadow: 0 8px 22px rgba(49, 86, 184, .10);
+}
+.module-card .module-icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+.module-card h3 {
+    font-family: Poppins, sans-serif;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+.module-card p {
+    font-size: 14px;
+    color: #65708A;
+    line-height: 1.6;
+}
+.lesson {
+    padding: 30px;
+    margin: 26px 0;
+    background: white;
+    border: 1px solid #E5E8F2;
+    border-radius: 18px;
+    scroll-margin-top: 25px;
+}
+.lesson h2 {
+    font-family: Poppins, sans-serif;
+    color: #3156B8;
+    margin-bottom: 14px;
+}
+.lesson h3 {
+    font-family: Poppins, sans-serif;
+    font-size: 17px;
+    margin: 22px 0 8px;
+    color: #25304A;
+}
+.lesson p, .lesson li {
+    color: #58647D;
+    line-height: 1.8;
+}
+.lesson ul {
+    padding-left: 22px;
+}
+.tip {
+    background: #EAE6FA;
+    border-left: 4px solid #7657C8;
+    padding: 16px 20px;
+    border-radius: 9px;
+    margin-top: 20px;
+    color: #3C3562;
+    line-height: 1.7;
+}
+.activity {
+    background: #F5F7FC;
+    padding: 22px;
+    border-radius: 14px;
+    margin-top: 22px;
+}
+.activity button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 9px 0;
+    padding: 13px 16px;
+    border: 1px solid #DDE2EF;
+    border-radius: 9px;
+    background: white;
+    color: #25304A;
+    cursor: pointer;
+    font: inherit;
+}
+.activity button:hover {
+    border-color: #7657C8;
+    background: #F0EDFC;
+}
+.activity button:focus-visible {
+    outline: 3px solid #7657C8;
+    outline-offset: 3px;
+}
+.feedback {
+    font-weight: 600;
+    margin-top: 14px;
+}
+@media(max-width:600px) {
+    .intro-box {
+        padding: 28px 22px;
+    }
+    .lesson {
+        padding: 22px;
+    }
+}
+</style>
 </head>
+
 <body>
-<header class="site-header"><div class="container nav-wrap">
-<a class="brand" href="../index.html"><span class="brand-mark">✦</span><span class="brand-name">Conecta <strong>Digital</strong></span></a>
-<nav class="main-nav" aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../index.html#trilhas">Aprenda</a><a href="../index.html#sobre">Sobre</a></nav>
-</div></header>
-<main class="section"><div class="container">
-<span class="eyebrow">CONECTA DIGITAL</span><h1>Informática básica</h1>
-<p style="max-width:650px;color:#65708A">Conheça o computador, seus componentes e aprenda a organizar arquivos e pastas.</p>
-<p><a class="button button-primary" href="../index.html">Voltar à página inicial</a></p>
-</div></main>
-<footer class="site-footer"><div class="container footer-inner"><span>Conecta Digital</span><span class="copyright">Projeto educativo de inclusão digital.</span></div></footer>
-</body></html>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+        <a class="brand" href="../index.html">
+            <span class="brand-mark">✦</span>
+            <span class="brand-name">Conecta <strong>Digital</strong></span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a href="../index.html">Início</a>
+            <a href="../index.html#trilhas">Aprenda</a>
+            <a href="../index.html#sobre">Sobre</a>
+        </nav>
+    </div>
+</header>
+
+<main class="section">
+<div class="container">
+
+    <span class="eyebrow">TRILHA DE APRENDIZAGEM</span>
+
+    <section class="intro-box">
+        <h1>Informática básica</h1>
+        <p>
+            O mundo digital está cheio de possibilidades!
+            Nesta trilha, você vai conhecer o computador,
+            aprender a utilizar seus principais recursos e
+            descobrir como organizar suas informações.
+            Vamos começar?
+        </p>
+        <a class="button button-primary" href="#conteudos">
+            Começar a aprender
+        </a>
+    </section>
+
+    <section id="conteudos">
+        <h2>O que você vai aprender?</h2>
+        <p>Escolha um assunto e explore os conteúdos da trilha.</p>
+
+        <div class="module-grid">
+
+            <a class="module-card" href="#computador">
+                <div class="module-icon">💻</div>
+                <h3>Conhecendo o computador</h3>
+                <p>Entenda o que é informática e como o computador funciona.</p>
+            </a>
+
+            <a class="module-card" href="#componentes">
+                <div class="module-icon">🖥️</div>
+                <h3>Componentes e periféricos</h3>
+                <p>Conheça as partes físicas e os acessórios do computador.</p>
+            </a>
+
+            <a class="module-card" href="#teclado">
+                <div class="module-icon">⌨️</div>
+                <h3>Teclado e mouse</h3>
+                <p>Aprenda a utilizar os principais dispositivos de entrada.</p>
+            </a>
+
+            <a class="module-card" href="#arquivos">
+                <div class="module-icon">📁</div>
+                <h3>Arquivos e pastas</h3>
+                <p>Descubra como salvar, localizar e organizar documentos.</p>
+            </a>
+
+            <a class="module-card" href="#sistemas">
+                <div class="module-icon">⚙️</div>
+                <h3>Sistemas operacionais</h3>
+                <p>Conheça os programas responsáveis pelo funcionamento do computador.</p>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="lesson" id="computador">
+        <h2>01. Conhecendo o computador</h2>
+
+        <p>
+            O computador é um equipamento eletrônico capaz de receber,
+            processar, armazenar e apresentar informações.
+            Ele pode ser utilizado para estudar, trabalhar,
+            pesquisar, criar documentos, assistir a vídeos e muito mais.
+        </p>
+
+        <h3>Onde encontramos computadores?</h3>
+        <ul>
+            <li>Computadores de mesa, também chamados de desktops.</li>
+            <li>Notebooks e laptops.</li>
+            <li>Tablets.</li>
+            <li>Smartphones, que também possuem recursos de computação.</li>
+        </ul>
+
+        <h3>Como ele funciona?</h3>
+        <p>
+            De maneira simplificada, o computador recebe informações
+            por meio de dispositivos como teclado e mouse.
+            Depois, processa esses dados e apresenta o resultado
+            na tela ou em outros dispositivos.
+        </p>
+
+        <div class="tip">
+            💡 <strong>Você sabia?</strong>
+            Quando você digita uma pesquisa no computador,
+            ele recebe seu comando, processa a informação
+            e apresenta os resultados na tela.
+        </div>
+    </section>
+
+    <section class="lesson" id="componentes">
+        <h2>02. Componentes e periféricos</h2>
+
+        <p>
+            O computador possui diferentes componentes que trabalham
+            juntos para permitir seu funcionamento.
+            Alguns ficam dentro do equipamento, enquanto outros
+            podem ser conectados externamente.
+        </p>
+
+        <h3>Principais componentes</h3>
+        <ul>
+            <li><strong>Processador (CPU):</strong> executa instruções e realiza operações.</li>
+            <li><strong>Memória RAM:</strong> armazena temporariamente os dados utilizados durante o funcionamento.</li>
+            <li><strong>Armazenamento:</strong> guarda arquivos e programas, como em SSDs e HDs.</li>
+            <li><strong>Placa-mãe:</strong> conecta os principais componentes do computador.</li>
+        </ul>
+
+        <h3>O que são periféricos?</h3>
+        <p>
+            São dispositivos conectados ao computador que ajudam
+            na entrada, saída ou armazenamento de informações.
+        </p>
+
+        <ul>
+            <li><strong>Monitor:</strong> apresenta imagens e informações.</li>
+            <li><strong>Teclado:</strong> permite digitar textos e comandos.</li>
+            <li><strong>Mouse:</strong> controla o ponteiro na tela.</li>
+            <li><strong>Impressora:</strong> permite imprimir documentos e imagens.</li>
+            <li><strong>Caixas de som:</strong> reproduzem áudio.</li>
+            <li><strong>Webcam:</strong> captura imagens e vídeos.</li>
+        </ul>
+
+        <div class="tip">
+            💡 <strong>Dica:</strong>
+            O monitor é um dispositivo de saída, pois apresenta
+            informações. O teclado é um dispositivo de entrada,
+            pois envia informações ao computador.
+        </div>
+    </section>
+
+    <section class="lesson" id="teclado">
+        <h2>03. Aprendendo a utilizar o teclado e o mouse</h2>
+
+        <p>
+            O teclado e o mouse são ferramentas importantes para
+            interagir com o computador.
+            Conhecer suas funções facilita a realização de tarefas.
+        </p>
+
+        <h3>Teclas importantes</h3>
+        <ul>
+            <li><strong>Enter:</strong> confirma comandos ou inicia uma nova linha.</li>
+            <li><strong>Backspace:</strong> apaga caracteres à esquerda do cursor.</li>
+            <li><strong>Delete:</strong> apaga caracteres à direita ou itens selecionados.</li>
+            <li><strong>Shift:</strong> permite digitar letras maiúsculas e acessar símbolos.</li>
+            <li><strong>Caps Lock:</strong> ativa ou desativa a digitação em letras maiúsculas.</li>
+            <li><strong>Espaço:</strong> insere espaços entre palavras.</li>
+            <li><strong>Esc:</strong> cancela ou fecha algumas operações.</li>
+        </ul>
+
+        <h3>Atalhos úteis</h3>
+        <ul>
+            <li><strong>Ctrl + C:</strong> copiar.</li>
+            <li><strong>Ctrl + V:</strong> colar.</li>
+            <li><strong>Ctrl + X:</strong> recortar.</li>
+            <li><strong>Ctrl + Z:</strong> desfazer a última ação.</li>
+            <li><strong>Ctrl + S:</strong> salvar.</li>
+            <li><strong>Ctrl + A:</strong> selecionar tudo.</li>
+        </ul>
+
+        <h3>Funções do mouse</h3>
+        <ul>
+            <li><strong>Clique:</strong> seleciona um item.</li>
+            <li><strong>Duplo clique:</strong> abre arquivos e programas em muitos ambientes.</li>
+            <li><strong>Clique com o botão direito:</strong> apresenta opções adicionais.</li>
+            <li><strong>Rolagem:</strong> movimenta a página para cima ou para baixo.</li>
+        </ul>
+
+        <div class="tip">
+            💡 <strong>Experimente!</strong>
+            Abra um editor de texto e pratique escrever uma frase.
+            Depois, experimente copiar e colar utilizando Ctrl + C e Ctrl + V.
+        </div>
+    </section>
+
+    <section class="lesson" id="arquivos">
+        <h2>04. Aprendendo a organizar arquivos e pastas</h2>
+
+        <p>
+            Arquivos são informações armazenadas no computador,
+            como documentos, fotografias, vídeos e músicas.
+            As pastas servem para organizar esses arquivos.
+        </p>
+
+        <h3>Exemplos de arquivos</h3>
+        <ul>
+            <li>Trabalho de escola: documento de texto.</li>
+            <li>Fotografia: arquivo de imagem.</li>
+            <li>Apresentação: arquivo de slides.</li>
+            <li>Música: arquivo de áudio.</li>
+            <li>Vídeo: arquivo audiovisual.</li>
+        </ul>
+
+        <h3>Como manter tudo organizado?</h3>
+        <ul>
+            <li>Crie pastas com nomes que indiquem seu conteúdo.</li>
+            <li>Separe documentos por assunto ou disciplina.</li>
+            <li>Utilize nomes claros para os arquivos.</li>
+            <li>Salve seus trabalhos em locais fáceis de encontrar.</li>
+            <li>Faça cópias de segurança dos documentos importantes.</li>
+        </ul>
+
+        <div class="tip">
+            💡 <strong>Exemplo prático:</strong>
+            Você pode criar uma pasta chamada "Escola" e,
+            dentro dela, outras pastas como "Matemática",
+            "Português" e "Ciências".
+        </div>
+    </section>
+
+    <section class="lesson" id="sistemas">
+        <h2>05. Conhecendo os sistemas operacionais</h2>
+
+        <p>
+            O sistema operacional é o software responsável por
+            gerenciar o funcionamento do computador e permitir
+            que o usuário utilize seus recursos.
+        </p>
+
+        <h3>Alguns exemplos</h3>
+        <ul>
+            <li><strong>Windows:</strong> sistema operacional desenvolvido pela Microsoft.</li>
+            <li><strong>Linux:</strong> família de sistemas operacionais de código aberto.</li>
+            <li><strong>macOS:</strong> sistema operacional utilizado nos computadores Mac.</li>
+            <li><strong>Android:</strong> sistema operacional muito utilizado em smartphones e tablets.</li>
+            <li><strong>iOS:</strong> sistema operacional utilizado nos iPhones.</li>
+        </ul>
+
+        <p>
+            Cada sistema possui sua própria interface e ferramentas,
+            mas todos ajudam a executar programas, organizar arquivos
+            e controlar os recursos do dispositivo.
+        </p>
+
+        <div class="tip">
+            💡 <strong>Para lembrar:</strong>
+            O sistema operacional funciona como uma ponte entre
+            o usuário, os programas e o hardware do computador.
+        </div>
+    </section>
+
+    <section class="lesson" id="atividade">
+        <h2>🎯 Vamos praticar?</h2>
+
+        <p>
+            Chegou a hora de testar o que você aprendeu!
+            Responda à pergunta abaixo e confira seu resultado.
+        </p>
+
+        <div class="activity">
+            <h3>Qual componente é responsável por executar instruções e realizar operações no computador?</h3>
+
+            <button type="button" onclick="responder(this, false)">
+                A) Monitor
+            </button>
+
+            <button type="button" onclick="responder(this, true)">
+                B) Processador
+            </button>
+
+            <button type="button" onclick="responder(this, false)">
+                C) Teclado
+            </button>
+
+            <button type="button" onclick="responder(this, false)">
+                D) Impressora
+            </button>
+
+            <p id="feedback" class="feedback" aria-live="polite"></p>
+        </div>
+    </section>
+
+    <div style="text-align:center; margin:40px 0;">
+        <a class="button button-primary" href="../index.html">
+            Voltar à página inicial
+        </a>
+    </div>
+
+</div>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <span>Conecta Digital</span>
+        <span class="copyright">Projeto educativo de inclusão digital.</span>
+    </div>
+</footer>
+
+<script>
+function responder(botao, correta) {
+    const feedback = document.getElementById("feedback");
+    const botoes = document.querySelectorAll(".activity button");
+
+    botoes.forEach(item => {
+        item.disabled = true;
+        item.style.cursor = "default";
+    });
+
+    if (correta) {
+        feedback.textContent = "🎉 Muito bem! O processador executa instruções e realiza operações.";
+        feedback.style.color = "#23804B";
+    } else {
+        feedback.textContent = "Quase lá! A resposta correta é o processador. Revise o conteúdo dos componentes!";
+        feedback.style.color = "#B45B30";
+    }
+}
+</script>
+
+</body>
+</html>

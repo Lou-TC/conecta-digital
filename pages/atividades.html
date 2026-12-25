@@ -1,22 +1,491 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Atividades | Conecta Digital</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
+
+<style>
+.activity-hero {
+  background: linear-gradient(120deg,#3156B8,#7657C8);
+  color: white;
+  padding: 48px;
+  border-radius: 24px;
+  margin-bottom: 35px;
+}
+.activity-hero h1 {
+  font-family: Poppins,sans-serif;
+  font-size: clamp(30px,5vw,44px);
+  margin: 12px 0;
+}
+.activity-hero p {
+  max-width: 650px;
+  line-height: 1.7;
+  opacity: .95;
+}
+.activity-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.progress-area {
+  margin: 25px 0;
+}
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+.progress-track {
+  height: 10px;
+  background: #EAE6FA;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg,#3156B8,#7657C8);
+  transition: width .3s;
+}
+.quiz-card {
+  background: white;
+  border: 1px solid #E6E9F2;
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 20px rgba(37,48,74,.05);
+}
+.quiz-category {
+  display: inline-block;
+  background: #EAE6FA;
+  color: #6046A8;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.quiz-card h2 {
+  font-family: Poppins,sans-serif;
+  font-size: 20px;
+  color: #25304A;
+  margin-bottom: 20px;
+}
+.question-number {
+  color: #7657C8;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.answers {
+  display: grid;
+  gap: 10px;
+}
+.answer-button {
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  border: 1px solid #DDE2EF;
+  border-radius: 12px;
+  background: #F8F9FD;
+  color: #25304A;
+  font: inherit;
+  cursor: pointer;
+  transition: .2s;
+}
+.answer-button:hover:not(:disabled) {
+  border-color: #7657C8;
+  background: #F0EDFA;
+}
+.answer-button:disabled {
+  cursor: default;
+  opacity: 1;
+}
+.answer-button.correct {
+  background: #E5F7EC;
+  border-color: #45A56B;
+  color: #21683C;
+}
+.answer-button.incorrect {
+  background: #FCEAEA;
+  border-color: #D96A6A;
+  color: #963C3C;
+}
+.feedback {
+  display: none;
+  margin-top: 15px;
+  padding: 13px 15px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.feedback.show { display: block; }
+.feedback.good {
+  background: #E5F7EC;
+  color: #21683C;
+}
+.feedback.bad {
+  background: #FCEAEA;
+  color: #963C3C;
+}
+.result-card {
+  display: none;
+  text-align: center;
+  padding: 35px 25px;
+  background: #F0EDFA;
+  border-radius: 20px;
+  margin-top: 30px;
+}
+.result-card.show { display: block; }
+.result-card h2 {
+  font-family: Poppins,sans-serif;
+  color: #6046A8;
+  font-size: 27px;
+}
+.result-score {
+  font-size: 42px;
+  font-weight: 800;
+  color: #3156B8;
+  margin: 15px 0;
+}
+.quiz-button {
+  display: inline-block;
+  border: none;
+  border-radius: 30px;
+  background: #3156B8;
+  color: white;
+  padding: 13px 24px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 15px;
+}
+.quiz-button:hover { background: #7657C8; }
+.quiz-intro {
+  color: #65708A;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+@media(max-width:600px) {
+  .activity-hero { padding: 28px 22px; }
+  .quiz-card { padding: 21px; }
+}
+</style>
 </head>
+
 <body>
-<header class="site-header"><div class="container nav-wrap">
-<a class="brand" href="../index.html"><span class="brand-mark">✦</span><span class="brand-name">Conecta <strong>Digital</strong></span></a>
-<nav class="main-nav" aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../index.html#trilhas">Aprenda</a><a href="../index.html#sobre">Sobre</a></nav>
-</div></header>
-<main class="section"><div class="container">
-<span class="eyebrow">CONECTA DIGITAL</span><h1>Atividades</h1>
-<p style="max-width:650px;color:#65708A">Em breve: desafios e questionários para colocar seus conhecimentos em prática.</p>
-<p><a class="button button-primary" href="../index.html">Voltar à página inicial</a></p>
-</div></main>
-<footer class="site-footer"><div class="container footer-inner"><span>Conecta Digital</span><span class="copyright">Projeto educativo de inclusão digital.</span></div></footer>
-</body></html>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">✦</span>
+      <span class="brand-name">Conecta <strong>Digital</strong></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="../index.html">Início</a>
+      <a href="../index.html#trilhas">Aprenda</a>
+      <a href="../index.html#sobre">Sobre</a>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+<div class="container">
+
+  <section class="activity-hero">
+    <span class="activity-label">APRENDA NA PRÁTICA</span>
+    <h1>Desafie seus conhecimentos!</h1>
+    <p>
+      Chegou a hora de colocar em prática tudo o que você aprendeu.
+      Responda às perguntas, descubra o quanto já sabe e fortaleça
+      suas habilidades no mundo digital!
+    </p>
+  </section>
+
+  <h2 style="font-family:Poppins,sans-serif;color:#25304A">
+    Sua jornada de aprendizagem
+  </h2>
+
+  <p class="quiz-intro">
+    São 9 perguntas sobre informática básica, ferramentas digitais
+    e segurança na internet. Escolha uma alternativa em cada questão
+    e acompanhe seu progresso!
+  </p>
+
+  <div class="progress-area">
+    <div class="progress-info">
+      <span id="progressText">Pergunta 0 de 9</span>
+      <span id="scoreText">Acertos: 0</span>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </div>
+
+  <div id="quiz">
+
+    <section class="quiz-card" data-answer="1">
+      <div class="question-number">PERGUNTA 1</div>
+      <span class="quiz-category">Informática básica</span>
+      <h2>Qual é a principal função do teclado?</h2>
+      <div class="answers">
+        <button class="answer-button" data-option="0">A) Exibir imagens na tela.</button>
+        <button class="answer-button" data-option="1">B) Digitar letras, números e comandos.</button>
+        <button class="answer-button" data-option="2">C) Imprimir documentos.</button>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <section class="quiz-card" data-answer="0">
+      <div class="question-number">PERGUNTA 2</div>
+      <span class="quiz-category">Informática básica</span>
+      <h2>Onde podemos organizar documentos e imagens no computador?</h2>
+      <div class="answers">
+        <button class="answer-button" data-option="0">A) Em pastas e arquivos.</button>
+        <button class="answer-button" data-option="1">B) Apenas na lixeira.</button>
+        <button class="answer-button" data-option="2">C) Somente na internet.</button>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <section class="quiz-card" data-answer="2">
+      <div class="question-number">PERGUNTA 3</div>
+      <span class="quiz-category">Informática básica</span>
+      <h2>Qual destes é um sistema operacional?</h2>
+      <div class="answers">
+        <button class="answer-button" data-option="0">A) Google Chrome.</button>
+        <button class="answer-button" data-option="1">B) Microsoft Word.</button>
+        <button class="answer-button" data-option="2">C) Windows.</button>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <section class="quiz-card" data-answer="1">
+      <div class="question-number">PERGUNTA 4</div>
+      <span class="quiz-category">Ferramentas digitais</span>
+      <h2>Qual ferramenta é indicada para criar apresentações de slides?</h2>
+      <div class="answers">
+        <button class="answer-button" data-option="0">A) Calculadora.</button>
+        <button class="answer-button" data-option="1">B) PowerPoint.</button>
+        <button class="answer-button" data-option="2">C) Bloco de notas.</button>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <section class="quiz-card" data-answer="0">
+      <div class="question-number">PERGUNTA 5</div>
+      <span class="quiz-category">Ferramentas digitais</span>
+      <h2>O que significa armazenar um arquivo na nuvem?</h2>
+      <div class="answers">
+        <button class="answer-button" data-option="0">A) Guardar o arquivo em um serviço online.</button>
+        <button class="answer-button" data-option="1">B) Imprimir o arquivo em papel.</button>
+        <button class="answer-button" data-option="2">C) Apagar o arquivo definitivamente.</button>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <section class="quiz-card" data-answer="2">
+      <div class="question-number">PERGUNTA 6</div>
+      <span class="quiz-category">Ferramentas digitais</span>
+      <h2>Ao pesquisar um trabalho escolar, o que devemos fazer?</h2>
+      <div class="answers">
+        <button class="answer-button" data-option="0">A) Copiar o primeiro resultado sem ler.</button>
+        <button class="answer-button" data-option="1">B) Usar qualquer informação encontrada.</button>
+        <button class="answer-button" data-option="2">C) Verificar a fonte e comparar informações.</button>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <section class="quiz-card" data-answer="1">
+      <div class="question-number">PERGUNTA 7</div>
+      <span class="quiz-category">Segurança digital</span>
+      <h2>Como deve ser uma senha segura?</h2>
+      <div class="answers">
+        <button class="answer-button" data-option="0">A) Apenas sua data de nascimento.</button>
+        <button class="answer-button" data-option="1">B) Longa, única e difícil de adivinhar.</button>
+        <button class="answer-button" data-option="2">C) Seu nome e sobrenome.</button>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <section class="quiz-card" data-answer="0">
+      <div class="question-number">PERGUNTA 8</div>
+      <span class="quiz-category">Segurança digital</span>
+      <h2>Você recebeu um link estranho prometendo um prêmio. O que fazer?</h2>
+      <div class="answers">
+        <button class="answer-button" data-option="0">A) Não clicar e verificar se a mensagem é confiável.</button>
+        <button class="answer-button" data-option="1">B) Clicar imediatamente.</button>
+        <button class="answer-button" data-option="2">C) Compartilhar com todos os amigos.</button>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <section class="quiz-card" data-answer="2">
+      <div class="question-number">PERGUNTA 9</div>
+      <span class="quiz-category">Segurança digital</span>
+      <h2>O que fazer ao presenciar uma situação de cyberbullying?</h2>
+      <div class="answers">
+        <button class="answer-button" data-option="0">A) Compartilhar a publicação para mais pessoas verem.</button>
+        <button class="answer-button" data-option="1">B) Ignorar e participar das brincadeiras.</button>
+        <button class="answer-button" data-option="2">C) Não compartilhar, guardar evidências e procurar ajuda.</button>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+  </div>
+
+  <section class="result-card" id="resultCard" aria-live="polite">
+    <h2 id="resultTitle">Parabéns!</h2>
+    <div class="result-score" id="finalScore">0/9</div>
+    <p id="resultMessage"></p>
+    <button class="quiz-button" onclick="reiniciarQuiz()">Refazer atividades</button>
+  </section>
+
+  <p style="margin-top:35px">
+    <a class="button button-primary" href="../index.html">Voltar à página inicial</a>
+  </p>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>Conecta Digital</span>
+    <span class="copyright">Projeto educativo de inclusão digital.</span>
+  </div>
+</footer>
+
+<script>
+const explicacoes = [
+  "O teclado permite inserir letras, números e comandos no computador.",
+  "Pastas ajudam a organizar arquivos, facilitando sua localização.",
+  "O Windows é um sistema operacional que permite utilizar o computador.",
+  "O PowerPoint é uma ferramenta utilizada para criar apresentações.",
+  "A nuvem permite guardar arquivos em serviços online e acessá-los pela internet.",
+  "Conferir fontes e comparar informações ajuda a evitar conteúdos incorretos.",
+  "Uma senha longa e exclusiva dificulta o acesso indevido às suas contas.",
+  "Links suspeitos podem levar a golpes e páginas falsas. Verifique antes de clicar.",
+  "É importante não espalhar o conteúdo, preservar evidências e procurar um adulto ou responsável."
+];
+
+let respondidas = 0;
+let acertos = 0;
+
+const questoes = document.querySelectorAll(".quiz-card");
+const total = questoes.length;
+
+questoes.forEach((questao, indice) => {
+  const botoes = questao.querySelectorAll(".answer-button");
+  const respostaCorreta = Number(questao.dataset.answer);
+  const feedback = questao.querySelector(".feedback");
+
+  botoes.forEach(botao => {
+    botao.addEventListener("click", () => {
+      if (questao.dataset.respondida === "true") return;
+
+      questao.dataset.respondida = "true";
+      respondidas++;
+
+      const escolha = Number(botao.dataset.option);
+      const acertou = escolha === respostaCorreta;
+
+      if (acertou) {
+        acertos++;
+        botao.classList.add("correct");
+        feedback.textContent = "Muito bem! " + explicacoes[indice];
+        feedback.className = "feedback show good";
+      } else {
+        botao.classList.add("incorrect");
+        botoes[respostaCorreta].classList.add("correct");
+        feedback.textContent = "Não foi dessa vez! " + explicacoes[indice];
+        feedback.className = "feedback show bad";
+      }
+
+      botoes.forEach(b => b.disabled = true);
+      atualizarProgresso();
+
+      if (respondidas === total) {
+        mostrarResultado();
+      }
+    });
+  });
+});
+
+function atualizarProgresso() {
+  document.getElementById("progressText").textContent =
+    "Pergunta " + respondidas + " de " + total;
+
+  document.getElementById("scoreText").textContent =
+    "Acertos: " + acertos;
+
+  document.getElementById("progressFill").style.width =
+    (respondidas / total * 100) + "%";
+}
+
+function mostrarResultado() {
+  const resultado = document.getElementById("resultCard");
+  const titulo = document.getElementById("resultTitle");
+  const mensagem = document.getElementById("resultMessage");
+
+  document.getElementById("finalScore").textContent =
+    acertos + "/" + total;
+
+  if (acertos === 9) {
+    titulo.textContent = "Incrível! Você arrasou!";
+    mensagem.textContent =
+      "Você demonstrou excelente conhecimento sobre o mundo digital. Continue aprendendo!";
+  } else if (acertos >= 6) {
+    titulo.textContent = "Muito bem! Continue assim!";
+    mensagem.textContent =
+      "Você já possui bons conhecimentos digitais. Revise os assuntos das questões que errou para aprender ainda mais.";
+  } else if (acertos >= 3) {
+    titulo.textContent = "Você está no caminho!";
+    mensagem.textContent =
+      "Cada tentativa é uma oportunidade de aprender. Explore novamente os módulos e tente outra vez!";
+  } else {
+    titulo.textContent = "Vamos aprender juntos!";
+    mensagem.textContent =
+      "Não desanime! Volte aos conteúdos de informática, ferramentas digitais e segurança para fortalecer seus conhecimentos.";
+  }
+
+  resultado.classList.add("show");
+  resultado.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+function reiniciarQuiz() {
+  respondidas = 0;
+  acertos = 0;
+
+  questoes.forEach(questao => {
+    delete questao.dataset.respondida;
+
+    questao.querySelectorAll(".answer-button").forEach(botao => {
+      botao.disabled = false;
+      botao.classList.remove("correct", "incorrect");
+    });
+
+    const feedback = questao.querySelector(".feedback");
+    feedback.textContent = "";
+    feedback.className = "feedback";
+  });
+
+  document.getElementById("resultCard").classList.remove("show");
+  atualizarProgresso();
+
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>

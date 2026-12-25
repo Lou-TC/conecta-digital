@@ -1,22 +1,508 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Segurança digital | Conecta Digital</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="../css/style.css">
+
+<style>
+.intro-box {
+    background: linear-gradient(135deg, #3156B8, #7657C8);
+    color: white;
+    padding: 42px;
+    border-radius: 22px;
+    margin: 28px 0;
+}
+.intro-box h1 {
+    color: white;
+    margin-bottom: 14px;
+}
+.intro-box p {
+    max-width: 680px;
+    line-height: 1.8;
+    color: #F2F0FF;
+}
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin: 28px 0 50px;
+}
+.module-card {
+    display: block;
+    padding: 22px;
+    background: white;
+    border: 1px solid #E5E8F2;
+    border-radius: 16px;
+    text-decoration: none;
+    color: #25304A;
+    transition: .2s ease;
+}
+.module-card:hover {
+    transform: translateY(-4px);
+    border-color: #7657C8;
+    box-shadow: 0 8px 22px rgba(49, 86, 184, .10);
+}
+.module-icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+.module-card h3 {
+    font-family: Poppins, sans-serif;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+.module-card p {
+    font-size: 14px;
+    color: #65708A;
+    line-height: 1.6;
+}
+.lesson {
+    padding: 30px;
+    margin: 26px 0;
+    background: white;
+    border: 1px solid #E5E8F2;
+    border-radius: 18px;
+    scroll-margin-top: 25px;
+}
+.lesson h2 {
+    font-family: Poppins, sans-serif;
+    color: #3156B8;
+    margin-bottom: 14px;
+}
+.lesson h3 {
+    font-family: Poppins, sans-serif;
+    font-size: 17px;
+    margin: 22px 0 8px;
+    color: #25304A;
+}
+.lesson p, .lesson li {
+    color: #58647D;
+    line-height: 1.8;
+}
+.lesson ul {
+    padding-left: 22px;
+}
+.tip {
+    background: #EAE6FA;
+    border-left: 4px solid #7657C8;
+    padding: 16px 20px;
+    border-radius: 9px;
+    margin-top: 20px;
+    color: #3C3562;
+    line-height: 1.7;
+}
+.warning {
+    background: #FFF4E8;
+    border-left: 4px solid #E49A3A;
+    padding: 16px 20px;
+    border-radius: 9px;
+    margin-top: 20px;
+    color: #704719;
+    line-height: 1.7;
+}
+.activity {
+    background: #F5F7FC;
+    padding: 22px;
+    border-radius: 14px;
+    margin-top: 22px;
+}
+.activity button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 9px 0;
+    padding: 13px 16px;
+    border: 1px solid #DDE2EF;
+    border-radius: 9px;
+    background: white;
+    color: #25304A;
+    cursor: pointer;
+    font: inherit;
+}
+.activity button:hover {
+    border-color: #7657C8;
+    background: #F0EDFC;
+}
+.activity button:focus-visible {
+    outline: 3px solid #7657C8;
+    outline-offset: 3px;
+}
+.feedback {
+    font-weight: 600;
+    margin-top: 14px;
+}
+@media(max-width:600px) {
+    .intro-box { padding: 28px 22px; }
+    .lesson { padding: 22px; }
+}
+</style>
 </head>
+
 <body>
-<header class="site-header"><div class="container nav-wrap">
-<a class="brand" href="../index.html"><span class="brand-mark">✦</span><span class="brand-name">Conecta <strong>Digital</strong></span></a>
-<nav class="main-nav" aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../index.html#trilhas">Aprenda</a><a href="../index.html#sobre">Sobre</a></nav>
-</div></header>
-<main class="section"><div class="container">
-<span class="eyebrow">CONECTA DIGITAL</span><h1>Segurança digital</h1>
-<p style="max-width:650px;color:#65708A">Aprenda a proteger seus dados, reconhecer mensagens suspeitas e navegar com responsabilidade.</p>
-<p><a class="button button-primary" href="../index.html">Voltar à página inicial</a></p>
-</div></main>
-<footer class="site-footer"><div class="container footer-inner"><span>Conecta Digital</span><span class="copyright">Projeto educativo de inclusão digital.</span></div></footer>
-</body></html>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+        <a class="brand" href="../index.html">
+            <span class="brand-mark">✦</span>
+            <span class="brand-name">Conecta <strong>Digital</strong></span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a href="../index.html">Início</a>
+            <a href="../index.html#trilhas">Aprenda</a>
+            <a href="../index.html#sobre">Sobre</a>
+        </nav>
+    </div>
+</header>
+
+<main class="section">
+<div class="container">
+
+    <span class="eyebrow">TRILHA DE APRENDIZAGEM</span>
+
+    <section class="intro-box">
+        <h1>Segurança digital</h1>
+        <p>
+            A internet oferece muitas oportunidades para aprender,
+            conversar e se divertir. Mas também exige atenção e
+            responsabilidade. Nesta trilha, você vai aprender a
+            proteger suas informações, identificar riscos e navegar
+            com mais segurança.
+        </p>
+        <a class="button button-primary" href="#conteudos">
+            Começar a aprender
+        </a>
+    </section>
+
+    <section id="conteudos">
+        <h2>O que você vai aprender?</h2>
+        <p>Conheça os principais cuidados para aproveitar a internet com segurança.</p>
+
+        <div class="module-grid">
+
+            <a class="module-card" href="#senhas">
+                <div class="module-icon">🔑</div>
+                <h3>Senhas seguras</h3>
+                <p>Aprenda a criar senhas fortes e proteger suas contas.</p>
+            </a>
+
+            <a class="module-card" href="#golpes">
+                <div class="module-icon">🚨</div>
+                <h3>Golpes e links suspeitos</h3>
+                <p>Reconheça mensagens falsas e tentativas de fraude.</p>
+            </a>
+
+            <a class="module-card" href="#dados">
+                <div class="module-icon">🛡️</div>
+                <h3>Proteção de dados</h3>
+                <p>Entenda quais informações pessoais precisam de cuidado.</p>
+            </a>
+
+            <a class="module-card" href="#redes">
+                <div class="module-icon">📱</div>
+                <h3>Privacidade nas redes sociais</h3>
+                <p>Configure sua privacidade e pense antes de compartilhar.</p>
+            </a>
+
+            <a class="module-card" href="#cyberbullying">
+                <div class="module-icon">💬</div>
+                <h3>Cyberbullying e respeito</h3>
+                <p>Entenda como agir diante de agressões no ambiente digital.</p>
+            </a>
+
+            <a class="module-card" href="#ajuda">
+                <div class="module-icon">🤝</div>
+                <h3>Como pedir ajuda</h3>
+                <p>Saiba o que fazer ao encontrar situações de risco.</p>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="lesson" id="senhas">
+        <h2>01. Criando senhas seguras</h2>
+
+        <p>
+            As senhas funcionam como chaves de acesso às nossas contas
+            digitais. Elas ajudam a proteger e-mails, redes sociais,
+            jogos, aplicativos e outros serviços.
+        </p>
+
+        <h3>Como criar uma senha forte?</h3>
+        <ul>
+            <li>Utilize senhas longas e difíceis de adivinhar.</li>
+            <li>Combine letras maiúsculas, minúsculas, números e símbolos quando possível.</li>
+            <li>Evite nomes, datas de nascimento e informações pessoais.</li>
+            <li>Não utilize a mesma senha em todas as contas.</li>
+            <li>Ative a autenticação em duas etapas quando disponível.</li>
+        </ul>
+
+        <h3>O que evitar?</h3>
+        <ul>
+            <li>Usar sequências simples, como 123456.</li>
+            <li>Utilizar o próprio nome ou aniversário.</li>
+            <li>Compartilhar senhas com amigos ou desconhecidos.</li>
+            <li>Salvar senhas em computadores públicos.</li>
+        </ul>
+
+        <div class="tip">
+            💡 <strong>Dica:</strong>
+            Uma frase longa e fácil de lembrar, mas difícil de adivinhar,
+            pode ser uma boa base para criar uma senha.
+            Nunca compartilhe sua senha real durante atividades educativas.
+        </div>
+    </section>
+
+    <section class="lesson" id="golpes">
+        <h2>02. Golpes e links suspeitos</h2>
+
+        <p>
+            Golpes digitais são tentativas de enganar pessoas para
+            obter dinheiro, senhas, dados pessoais ou acesso às suas contas.
+            Eles podem chegar por mensagens, e-mails, redes sociais
+            e até aplicativos de conversa.
+        </p>
+
+        <h3>Exemplos de situações suspeitas</h3>
+        <ul>
+            <li>Mensagens informando que você ganhou um prêmio inesperado.</li>
+            <li>Links que prometem produtos gratuitos ou vantagens exageradas.</li>
+            <li>Mensagens que exigem uma resposta imediata para evitar um suposto bloqueio.</li>
+            <li>Pessoas desconhecidas solicitando códigos de verificação.</li>
+            <li>Perfis falsos que se passam por amigos, empresas ou instituições.</li>
+        </ul>
+
+        <h3>Como se proteger?</h3>
+        <ul>
+            <li>Não clique em links de origem desconhecida.</li>
+            <li>Confira cuidadosamente o endereço dos sites.</li>
+            <li>Confirme informações diretamente nos canais oficiais.</li>
+            <li>Nunca compartilhe códigos recebidos por SMS ou aplicativos.</li>
+            <li>Desconfie de ofertas boas demais para serem verdade.</li>
+        </ul>
+
+        <div class="warning">
+            ⚠️ <strong>Atenção!</strong>
+            Recebeu uma mensagem dizendo que ganhou um celular,
+            mas precisa informar seus dados para receber o prêmio?
+            Desconfie! Não forneça informações e procure um responsável.
+        </div>
+    </section>
+
+    <section class="lesson" id="dados">
+        <h2>03. Protegendo seus dados pessoais</h2>
+
+        <p>
+            Dados pessoais são informações que identificam ou podem
+            identificar uma pessoa. Alguns dados merecem cuidados
+            especiais porque podem causar riscos quando divulgados.
+        </p>
+
+        <h3>Exemplos de dados pessoais</h3>
+        <ul>
+            <li>Nome completo.</li>
+            <li>Endereço residencial.</li>
+            <li>Número de telefone.</li>
+            <li>Documentos de identificação.</li>
+            <li>Fotografias e vídeos pessoais.</li>
+            <li>Localização e rotina diária.</li>
+        </ul>
+
+        <h3>Como proteger suas informações?</h3>
+        <ul>
+            <li>Evite publicar dados pessoais em espaços públicos.</li>
+            <li>Não envie documentos para desconhecidos.</li>
+            <li>Verifique as permissões solicitadas por aplicativos.</li>
+            <li>Evite compartilhar sua localização em tempo real sem necessidade.</li>
+            <li>Converse com um responsável antes de fornecer informações em cadastros desconhecidos.</li>
+        </ul>
+
+        <div class="tip">
+            💡 <strong>Para refletir:</strong>
+            Antes de publicar uma fotografia ou informação,
+            pense se você se sentiria confortável caso ela fosse
+            vista por pessoas desconhecidas.
+        </div>
+    </section>
+
+    <section class="lesson" id="redes">
+        <h2>04. Privacidade nas redes sociais</h2>
+
+        <p>
+            As redes sociais permitem compartilhar momentos,
+            conversar e conhecer pessoas. Entretanto, é importante
+            compreender que nem tudo precisa ser publicado.
+        </p>
+
+        <h3>Cuidados importantes</h3>
+        <ul>
+            <li>Revise as configurações de privacidade do seu perfil.</li>
+            <li>Escolha com cuidado quem pode visualizar suas publicações.</li>
+            <li>Não aceite solicitações de pessoas desconhecidas sem avaliar os riscos.</li>
+            <li>Evite publicar informações sobre sua rotina e localização.</li>
+            <li>Pense antes de compartilhar fotografias de outras pessoas.</li>
+            <li>Respeite a imagem, a privacidade e a autorização dos outros.</li>
+        </ul>
+
+        <h3>O que é a pegada digital?</h3>
+        <p>
+            É o conjunto de registros e informações que deixamos
+            ao utilizar a internet, como publicações, comentários,
+            curtidas e interações.
+        </p>
+
+        <div class="tip">
+            💡 <strong>Lembre-se:</strong>
+            Mesmo quando uma publicação é apagada, outras pessoas
+            podem ter feito capturas de tela ou cópias.
+            Pense antes de publicar!
+        </div>
+    </section>
+
+    <section class="lesson" id="cyberbullying">
+        <h2>05. Cyberbullying e respeito na internet</h2>
+
+        <p>
+            Cyberbullying é uma forma de violência praticada por
+            meios digitais, envolvendo comportamentos repetidos
+            de humilhação, intimidação, ameaças ou exposição.
+        </p>
+
+        <h3>Como ele pode acontecer?</h3>
+        <ul>
+            <li>Mensagens ofensivas e ameaçadoras.</li>
+            <li>Divulgação de fotografias sem autorização para humilhar alguém.</li>
+            <li>Criação de perfis falsos para atacar outras pessoas.</li>
+            <li>Exclusão intencional e humilhação em grupos digitais.</li>
+            <li>Compartilhamento de boatos e conteúdos constrangedores.</li>
+        </ul>
+
+        <h3>Como agir?</h3>
+        <ul>
+            <li>Não participe nem compartilhe conteúdos ofensivos.</li>
+            <li>Guarde registros das mensagens e publicações, quando for seguro fazê-lo.</li>
+            <li>Bloqueie e denuncie os perfis responsáveis.</li>
+            <li>Procure um adulto de confiança ou alguém da escola.</li>
+            <li>Ofereça apoio à pessoa que está sofrendo a violência.</li>
+        </ul>
+
+        <div class="warning">
+            ❤️ <strong>Importante:</strong>
+            Ninguém merece ser humilhado ou ameaçado na internet.
+            Pedir ajuda não é sinal de fraqueza. É uma atitude de proteção.
+        </div>
+    </section>
+
+    <section class="lesson" id="ajuda">
+        <h2>06. Como pedir ajuda e denunciar</h2>
+
+        <p>
+            Se você encontrar uma situação perigosa, receber ameaças
+            ou perceber que alguém está tentando obter suas informações,
+            não enfrente o problema sozinho.
+        </p>
+
+        <h3>O que fazer?</h3>
+        <ul>
+            <li>Interrompa a conversa com a pessoa suspeita.</li>
+            <li>Não envie dinheiro, senhas ou códigos.</li>
+            <li>Guarde evidências, como mensagens e capturas de tela, sem se colocar em risco.</li>
+            <li>Converse com seus responsáveis ou um adulto de confiança.</li>
+            <li>Utilize os recursos de bloqueio e denúncia da plataforma.</li>
+            <li>Procure os canais oficiais de atendimento quando necessário.</li>
+        </ul>
+
+        <h3>Onde buscar orientação?</h3>
+        <ul>
+            <li><strong>SaferNet Brasil:</strong> oferece orientação sobre segurança e direitos humanos na internet.</li>
+            <li><strong>Disque 100:</strong> canal para denúncias de violações de direitos humanos.</li>
+            <li><strong>Polícia:</strong> em situações de ameaça ou crime, procure orientação das autoridades competentes.</li>
+        </ul>
+
+        <div class="tip">
+            💡 <strong>Uma regra importante:</strong>
+            Se algo na internet causar medo, desconforto ou parecer
+            perigoso, converse com alguém de confiança.
+            Você não precisa resolver tudo sozinho.
+        </div>
+    </section>
+
+    <section class="lesson" id="atividade">
+        <h2>🎯 Vamos praticar?</h2>
+
+        <p>
+            Imagine que você recebeu uma mensagem informando que
+            ganhou um prêmio e precisa clicar em um link para
+            informar seus dados pessoais.
+        </p>
+
+        <div class="activity">
+            <h3>Qual é a atitude mais segura?</h3>
+
+            <button type="button" onclick="responder(this, false)">
+                A) Clicar rapidamente para não perder o prêmio.
+            </button>
+
+            <button type="button" onclick="responder(this, false)">
+                B) Informar os dados e depois verificar se é verdadeiro.
+            </button>
+
+            <button type="button" onclick="responder(this, true)">
+                C) Não clicar, desconfiar da mensagem e verificar a informação em canais oficiais.
+            </button>
+
+            <button type="button" onclick="responder(this, false)">
+                D) Compartilhar a mensagem com todos os amigos.
+            </button>
+
+            <p id="feedback" class="feedback" aria-live="polite"></p>
+        </div>
+    </section>
+
+    <div style="text-align:center; margin:40px 0;">
+        <a class="button button-primary" href="../index.html">
+            Voltar à página inicial
+        </a>
+    </div>
+
+</div>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <span>Conecta Digital</span>
+        <span class="copyright">Projeto educativo de inclusão digital.</span>
+    </div>
+</footer>
+
+<script>
+function responder(botao, correta) {
+    const feedback = document.getElementById("feedback");
+    const botoes = document.querySelectorAll(".activity button");
+
+    botoes.forEach(item => {
+        item.disabled = true;
+        item.style.cursor = "default";
+    });
+
+    if (correta) {
+        feedback.textContent = "🎉 Muito bem! Nunca clique em links suspeitos nem forneça dados pessoais sem verificar a origem.";
+        feedback.style.color = "#23804B";
+    } else {
+        feedback.textContent = "Quase lá! A atitude correta é não clicar e verificar a mensagem em canais oficiais.";
+        feedback.style.color = "#B45B30";
+    }
+}
+</script>
+
+</body>
+</html>
